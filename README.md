@@ -1,33 +1,30 @@
-<img src="./banner.svg" width="100%" alt="Yufan Shi · AI agents and inference systems" />
+<img src="./banner.svg" width="100%" alt="Yufan Shi · AI systems and agent serving · KV cache compaction" />
 
-[Website](https://yufanpeter.github.io/)　·　[LinkedIn](https://www.linkedin.com/in/yufan-shi/)　·　[peteryufan28@gmail.com](mailto:peteryufan28@gmail.com)
+<p align="center"><samp><a href="https://yufanpeter.github.io/">website</a> · <a href="https://www.linkedin.com/in/yufan-shi/">linkedin</a> · <a href="mailto:peteryufan28@gmail.com">email</a></samp></p>
 
-## Hi, I'm Peter 👋
+**Hi, I'm Peter.** I build AI agents and study how to serve more of them on a single GPU.
 
-I'm an M.S. student in Electrical and Computer Engineering at **UC San Diego**. I build AI agents and study how to keep them useful when GPU memory is tight.
+I'm pursuing an M.S. in Electrical and Computer Engineering at **UC San Diego**. Previously, I worked on an autonomous deployment agent and the Agentic Readiness Benchmark as a software engineering intern at **Microsoft**.
 
-As a software engineering intern at **Microsoft**, I worked on an autonomous deployment agent and the **Agentic Readiness Benchmark**. I'm now exploring how agents can learn from experience through reinforcement learning.
+### What I'm building
 
-## Selected projects
+**[EdgeServe](https://github.com/YufanPeter/Memory-Aware-Agent-Edge-Serving)** lets agents read an entire search result, then trims less relevant sentences from the shared KV cache. With a 16,384-token budget on HotpotQA, it reached **33.55 correct answers per minute** at peak, up from 27.80 with a tuned KV-aware baseline.
 
-### [EdgeServe](https://github.com/YufanPeter/Memory-Aware-Agent-Edge-Serving) · Agent serving
+**[CartPilot](https://github.com/YufanPeter/E-commerce-AI-Agent)** is a multimodal iOS shopping agent that compares products and keeps track of your cart across requests. It won an **Outstanding Project Award** in the ByteDance AI full-stack challenge.
 
-How much of a search result does an agent need to keep? EdgeServe lets agents read the full result, then removes lower-ranked sentences from the shared KV cache. On HotpotQA with a 16,384-token pool, peak throughput rose from **27.80 to 33.55 correct answers per minute** compared with a tuned KV-aware baseline.
+**[FlagGems PR Review](https://github.com/YufanPeter/FlagGems-PR-Review)** checks Triton kernels for portability issues and flags gaps in test coverage. It explains each proposed fix and asks for approval before applying it.
 
-### [CartPilot](https://github.com/YufanPeter/E-commerce-AI-Agent) · Multimodal shopping
+<details>
+<summary>Tools I use</summary>
 
-An iOS shopping agent that compares products from a real catalog and manages a cart across turns. Built with SwiftUI and FastAPI. Received the **Outstanding Project Award** in the ByteDance AI full-stack challenge.
+- **ML** · Python, PyTorch, Hugging Face
+- **Apps** · SwiftUI, FastAPI, MySQL
+- **Infrastructure** · Linux, Docker, Git
 
-### [FlagGems PR Review](https://github.com/YufanPeter/FlagGems-PR-Review) · Developer tools
+</details>
 
-Checks pull requests for hardware compatibility, Triton kernel issues and test gaps. It explains the risks of proposed fixes and waits for human approval before applying them.
-
-## Tools I use
-
-`Python`  `PyTorch`  `Hugging Face`  `FastAPI`  `SwiftUI`  `MySQL`  `Docker`  `Linux`  `Git`
-
----
-
-**Meet Yakult** 🐈　My occasional coding supervisor.
-
-<img src="./cat.JPG" width="210" alt="Yakult, Peter's cat" />
+<details>
+<summary>Meet Yakult, my coding supervisor 🐈</summary>
+<br>
+<img src="./cat.JPG" width="230" alt="Yakult, Peter's cat" />
+</details>
