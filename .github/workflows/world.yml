@@ -1,0 +1,35 @@
+name: Update the pixel world
+
+on:
+  schedule:
+    - cron: "17 9 * * *" # every day, about 1-2 am in San Diego
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Get the past year of contributions
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LOGIN: ${{ github.repository_owner }}
+        run: |
+          gh api graphql -F login="$LOGIN" -f query='query($login:String!){user(login:$login){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{weekday contributionLevel}}}}}}' --jq '.data.user.contributionsCollection.contributionCalendar' > "$RUNNER_TEMP/contributions.json"
+      - name: Draw the world
+        run: node scripts/world.mjs "$RUNNER_TEMP/contributions.json" pixel
+      - name: Save it if it changed
+        run: |
+          git add README.md pixel
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the pixel world"
+          git push
