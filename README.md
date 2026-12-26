@@ -1,30 +1,17 @@
-<img src="./banner.svg" width="100%" alt="Yufan Shi · AI systems and agent serving · KV cache compaction" />
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./pixel/world-night.svg"><img src="./pixel/world-day.svg" width="100%" alt="A pixel-art world. The name Yufan Shi floats above the grass with Yakult the cat on top. Underground, each ore is a day of GitHub contributions from the past year, 331 in all."></picture></p>
 
-<p align="center"><samp><a href="https://yufanpeter.github.io/">website</a> · <a href="https://www.linkedin.com/in/yufan-shi/">linkedin</a> · <a href="mailto:peteryufan28@gmail.com">email</a></samp></p>
+<p><picture><source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="./pixel/intro-small-night.svg"><source media="(max-width: 543px)" srcset="./pixel/intro-small-day.svg"><source media="(prefers-color-scheme: dark)" srcset="./pixel/intro-wide-night.svg"><img src="./pixel/intro-wide-day.svg" width="100%" alt="Hi, I'm Yufan Shi, an M.S. student in Electrical and Computer Engineering at UC San Diego. My interests center on Agentic AI, Agentic Systems, Agent Infrastructure, and AI Applications. Previously, I interned at Microsoft, building multi-agent systems and agent benchmarks."></picture></p>
 
-**Hi, I'm Peter.** I build AI agents and study how to serve more of them on a single GPU.
+<h3><img src="./pixel/title-skills.svg" height="30" alt="Skills"></h3>
 
-I'm pursuing an M.S. in Electrical and Computer Engineering at **UC San Diego**. Previously, I worked on an autonomous deployment agent and the Agentic Readiness Benchmark as a software engineering intern at **Microsoft**.
+<p><picture><source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="./pixel/skills-small-night.svg"><source media="(max-width: 543px)" srcset="./pixel/skills-small-day.svg"><source media="(prefers-color-scheme: dark)" srcset="./pixel/skills-wide-night.svg"><img src="./pixel/skills-wide-day.svg" width="100%" alt="Python, PyTorch, Git, Docker, Hugging Face, MySQL, Linux"></picture></p>
 
-### What I'm building
+<h3><img src="./pixel/title-cat.svg" height="30" alt="My cat"></h3>
 
-**[EdgeServe](https://github.com/YufanPeter/Memory-Aware-Agent-Edge-Serving)** lets agents read an entire search result, then trims less relevant sentences from the shared KV cache. With a 16,384-token budget on HotpotQA, it reached **33.55 correct answers per minute** at peak, up from 27.80 with a tuned KV-aware baseline.
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./pixel/cat-night.svg"><img src="./pixel/cat-day.svg" width="100%" alt="A photo of Yakult, a grey tabby cat, framed on a cabin wall above a pixel Yakult asleep on a shark plush"></picture></p>
 
-**[CartPilot](https://github.com/YufanPeter/E-commerce-AI-Agent)** is a multimodal iOS shopping agent that compares products and keeps track of your cart across requests. It won an **Outstanding Project Award** in the ByteDance AI full-stack challenge.
+<p><picture><source media="(max-width: 543px) and (prefers-color-scheme: dark)" srcset="./pixel/caption-small-night.svg"><source media="(max-width: 543px)" srcset="./pixel/caption-small-day.svg"><source media="(prefers-color-scheme: dark)" srcset="./pixel/caption-wide-night.svg"><img src="./pixel/caption-wide-day.svg" width="100%" alt="This is Yakult, my coding supervisor."></picture></p>
 
-**[FlagGems PR Review](https://github.com/YufanPeter/FlagGems-PR-Review)** checks Triton kernels for portability issues and flags gaps in test coverage. It explains each proposed fix and asks for approval before applying it.
+<h3><img src="./pixel/title-connect.svg" height="30" alt="Connect"></h3>
 
-<details>
-<summary>Tools I use</summary>
-
-- **ML** · Python, PyTorch, Hugging Face
-- **Apps** · SwiftUI, FastAPI, MySQL
-- **Infrastructure** · Linux, Docker, Git
-
-</details>
-
-<details>
-<summary>Meet Yakult, my coding supervisor 🐈</summary>
-<br>
-<img src="./cat.JPG" width="230" alt="Yakult, Peter's cat" />
-</details>
+<p><a href="https://yufanpeter.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./pixel/go-website-night.svg"><img src="./pixel/go-website-day.svg" width="33.33%" alt="Website"></picture></a><a href="https://www.linkedin.com/in/yufan-shi/"><picture><source media="(prefers-color-scheme: dark)" srcset="./pixel/go-linkedin-night.svg"><img src="./pixel/go-linkedin-day.svg" width="33.33%" alt="LinkedIn"></picture></a><a href="mailto:peteryufan28@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./pixel/go-email-night.svg"><img src="./pixel/go-email-day.svg" width="33.33%" alt="Email"></picture></a></p>
