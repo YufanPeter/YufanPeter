@@ -21,7 +21,7 @@ jobs:
     timeout-minutes: 10
     environment:
       name: github-pages
-      url: ${{ steps.pages.outputs.page_url }}
+      url: ${{ steps.pages.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -49,5 +49,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: ${{ runner.temp }}/site
+      # GitHub sometimes can't find the upload right away, so try once more after a pause
       - id: pages
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - name: Wait before trying again
+        if: steps.pages.outcome == 'failure'
+        run: sleep 45
+      - id: retry
+        if: steps.pages.outcome == 'failure'
         uses: actions/deploy-pages@v5
